@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="TwoToOne">
+    <resource name="FSharpSignatureData.TwoToOne" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.TwoToOne" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.TwoToOne" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.TwoToOne" action="remove"></resource>
+    <resource name="FSharpOptimizationData.TwoToOne" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.TwoToOne" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.TwoToOne" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.TwoToOne" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.TwoToOne" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.TwoToOne" action="remove"></resource>
+  </assembly>
+</linker>

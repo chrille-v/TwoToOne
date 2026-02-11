@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "SlDwoHY68Xg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\chril\\source\\fsrepos\\TwoToOne\\TwoToOne.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\chril\\.nuget\\packages\\fsharp.core\\10.0.102\\fsharp.core.10.0.102.nupkg.sha512"
+  ],
+  "logs": []
+}
